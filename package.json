@@ -1,0 +1,10 @@
+{
+  "name": "della-pizza",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone website for DELLA pizzeria.",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  }
+}
